@@ -39,3 +39,8 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# flowdeck session artifacts
+.flowdeck/
+src/.flowdeck/
+
